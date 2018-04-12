@@ -128,3 +128,20 @@ PB-I2C0-THUNDER-CLICK.dtbo
 PB-I2C1-THUNDER-CLICK.dtbo
 ```
 
+# GPS:
+
+## [GNSS 4 click](https://www.mikroe.com/gnss-4-click)
+
+* bb-cape-overlays: (minimum version: 4.4.20180412.0-0rcnee1)
+* Kernel: (minimum version: 4.4/4.9/4.14)
+```
+PB-UART4-GNSS-4-CLICK.dtbo
+```
+
+## [GNSS 5 click (with pps)](https://www.mikroe.com/gnss-5-click)
+
+* bb-cape-overlays: (minimum version: 4.4.20180412.0-0rcnee1)
+* Kernel: (minimum version: 4.4/4.9/4.14)
+```
+PB-UART4-GNSS-5-CLICK.dtbo
+```
