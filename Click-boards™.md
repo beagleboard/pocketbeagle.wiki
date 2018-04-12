@@ -104,7 +104,7 @@ PB-I2C2-RTC-6-CLICK.dtbo
 ## [MPU 9DOF click](https://shop.mikroe.com/mpu-9dof-click)
 
 * bb-cape-overlays: (minimum version: 4.4.20171004.0-0rcnee1)
-* Kernel: (minimum version: 4.14.0-rc3-ti-r1)
+* Kernel: (minimum version: 4.14)
 ```
 PB-I2C1-MPU-9DOF-CLICK.dtbo
 PB-I2C2-MPU-9DOF-CLICK.dtbo
