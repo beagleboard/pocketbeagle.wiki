@@ -64,7 +64,7 @@ PB-SPI1-OLEDB-CLICK.dts
 ## [microSD click](https://www.mikroe.com/microsd-click)
 
 * bb-cape-overlays: (minimum version: 4.4.20180126.0-0rcnee0)
-* Kernel: (minimum version: 4.9.80-ti-r98)
+* Kernel: (minimum version: 4.9.80-ti-r98/4.14)
 ```
 PB-SPI0-MICROSD-CLICK.dts
 PB-SPI1-MICROSD-CLICK.dts
@@ -142,7 +142,7 @@ PB-UART4-GNSS-4-CLICK.dtbo
 
 * [External Antenna](https://www.digikey.com/products/en?lang=en&KeyWords=535-12915-ND)
 * bb-cape-overlays: (minimum version: 4.4.20180412.0-0rcnee1)
-* Kernel: (minimum version: 4.4/4.9/4.14)
+* Kernel: (minimum version: 4.9.88-ti-r110/4.14)
 ```
 PB-UART4-GNSS-5-CLICK.dtbo
 ```
