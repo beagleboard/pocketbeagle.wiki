@@ -140,6 +140,7 @@ PB-UART4-GNSS-4-CLICK.dtbo
 
 ## [GNSS 5 click (with pps)](https://www.mikroe.com/gnss-5-click)
 
+* [External Antenna](https://www.digikey.com/products/en?lang=en&KeyWords=535-12915-ND)
 * bb-cape-overlays: (minimum version: 4.4.20180412.0-0rcnee1)
 * Kernel: (minimum version: 4.4/4.9/4.14)
 ```
