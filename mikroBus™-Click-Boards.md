@@ -1,0 +1,1 @@
+See https://github.com/beagleboard/pocketbeagle/wiki/Click-boards%E2%84%A2
