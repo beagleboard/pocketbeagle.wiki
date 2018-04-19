@@ -34,10 +34,8 @@ To load an overlay, remove the # and replace the \<fileX\> with the matching nam
 
 * bb-cape-overlays: (minimum version: 4.4.20170927.0-0rcnee1)
 * Kernel: (minimum version: 4.4/4.9/4.14)
-```
-PB-SPI0-ETH-CLICK.dtbo
-PB-SPI1-ETH-CLICK.dtbo
-```
+* [PB-SPI0-ETH-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI0-ETH-CLICK.dts)
+* [PB-SPI1-ETH-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI1-ETH-CLICK.dts)
 
 ## [ETH WIZ click](https://shop.mikroe.com/eth-wiz-click)
 
