@@ -60,31 +60,21 @@ echo 1 > ${ocp}/48304000.epwmss/48304200.pwm/pwm/pwmchip*/pwm1/enable
 
 # CAN
 
-* dcan0_rx: P1_28 or P1_30
+* dcan0:
 ```
-config-pin P1_28 can
+config-pin P1_28 can    # rx
+config-pin P1_26 can    # tx
 #or
-config-pin P1_30 can
+config-pin P1_30 can    # rx
+config-pin P1_32 can    # tx
 ```
 
-* dcan0_tx: P1_26 or P1_32
+* dcan1:
 ```
-config-pin P1_26 can
+config-pin P2_09 can    # rx
+config-pin P2_11 can    # tx
 #or
-config-pin P1_32 can
-```
-
-* dcan1_rx: P2_09 or P2_25
-```
-config-pin P2_09 can
-#or
-config-pin P2_25 can
-```
-
-* dcan1_tx: P2_11 or P2_27
-```
-config-pin P2_11 can
-#or
-config-pin P2_27 can
+config-pin P2_25 can    # rx
+config-pin P2_27 can    # tx
 ```
 
