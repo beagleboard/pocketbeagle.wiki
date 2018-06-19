@@ -57,6 +57,15 @@ PB-SPI0-OLEDB-CLICK.dtbo
 PB-SPI1-OLEDB-CLICK.dtbo
 ```
 
+## [OLED C Display Click](https://www.mikroe.com/oled-c-click)
+
+* bb-cape-overlays: (minimum version: 4.4.20180619.0rcnee0)
+* Kernel: (minimum version: 4.9/4.14)
+* Needs GPIO 26 high to activate O-LED screen
+```
+PB-SPI1-OLEDC-CLICK.dtbo
+```
+
 # Storage:
 
 ## [microSD click](https://www.mikroe.com/microsd-click)
