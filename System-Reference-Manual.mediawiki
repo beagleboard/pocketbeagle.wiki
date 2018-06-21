@@ -2,7 +2,7 @@
 
 '''PocketBeagle'''
 
-'''System Reference Manual '''
+'''System Reference Manual (SRM)'''
 
 '''Revision A.x (on-line wiki edition)'''
 
