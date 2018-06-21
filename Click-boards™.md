@@ -57,7 +57,7 @@ To load an overlay, remove the # and replace the \<fileX\> with the matching nam
 
 * bb-cape-overlays: (minimum version: 4.4.20180619.0rcnee0)
 * Kernel: (minimum version: 4.9/4.14)
-* Needs GPIO 26 high to activate O-LED screen
+* [PB-SPI0-OLEDC-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI0-OLEDC-CLICK.dts)
 * [PB-SPI1-OLEDC-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI1-OLEDC-CLICK.dts)
 
 # Storage:
