@@ -41,10 +41,8 @@ To load an overlay, remove the # and replace the \<fileX\> with the matching nam
 
 * bb-cape-overlays: (minimum version: 4.4.20171005.0-0rcnee1)
 * Kernel: (minimum version: 4.4.91-ti-r133/4.9.53-ti-r67/4.14.0-rc3-ti-r2)
-```
-PB-SPI0-ETH-WIZ-CLICK.dtbo
-PB-SPI1-ETH-WIZ-CLICK.dtbo
-```
+* [PB-SPI0-ETH-WIZ-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI0-ETH-WIZ-CLICK.dts)
+* [PB-SPI1-ETH-WIZ-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI1-ETH-WIZ-CLICK.dts)
 
 # Display:
 
@@ -52,19 +50,15 @@ PB-SPI1-ETH-WIZ-CLICK.dtbo
 
 * bb-cape-overlays: (minimum version: 4.4.20180125.0-0rcnee0)
 * Kernel: (minimum version: 4.4.113-ti-r145/4.9.78-ti-r94/4.14.16-ti-r30)
-```
-PB-SPI0-OLEDB-CLICK.dtbo
-PB-SPI1-OLEDB-CLICK.dtbo
-```
+* [PB-SPI0-OLEDB-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI0-OLEDB-CLICK.dts)
+* [PB-SPI1-OLEDB-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI1-OLEDB-CLICK.dts)
 
-## [OLED C Display Click](https://www.mikroe.com/oled-c-click)
+## [OLED C Click](https://www.mikroe.com/oled-c-click)
 
 * bb-cape-overlays: (minimum version: 4.4.20180619.0rcnee0)
 * Kernel: (minimum version: 4.9/4.14)
 * Needs GPIO 26 high to activate O-LED screen
-```
-PB-SPI1-OLEDC-CLICK.dtbo
-```
+* [PB-SPI1-OLEDC-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI1-OLEDC-CLICK.dts)
 
 # Storage:
 
