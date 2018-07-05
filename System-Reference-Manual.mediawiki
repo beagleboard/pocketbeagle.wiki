@@ -601,7 +601,7 @@ Serial debug is provided via UART0 on the processor.  See Section 5.3.4 for the 
 ====== Figure 28. Serial Debug Connections  ======
 [[images/28fig-PB-serialdebug.png]]
 
-If serial boot is not used, the UART0 can be used to view boot messages during startup and can provide access to a console using a terminal access program like [http://www.putty.org/ ''Putty''].  To view the boot messages or use the console the UART should be set to a baud rate of 115200 and use 8 bits for data, no stop bit and 1 parity bit (8N1).
+If serial boot is not used, the UART0 can be used to view boot messages during startup and can provide access to a console using a terminal access program like [http://www.putty.org/ ''Putty''].  To view the boot messages or use the console the UART should be set to a baud rate of 115200 and use 8 bits for data, no parity bit and 1 stop bit (8N1).
 
 = '''6.0 Detailed Hardware Design ''' =
 
