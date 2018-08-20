@@ -2,9 +2,9 @@ Click boards™ are a flagship hardware product line of MikroElektronika - over 
 
 We do not make any claims of compatibility nor adherence to their specification. We've just seen that many of the Click boards "just work".
 
-Check the [https://github.com/beagleboard/pocketbeagle/wiki/System-Reference-Manual#72-mikrobus-socket-connections](System Reference Manual - mikroBus socket) section on where to physically connect the Click boards.
+Check the (https://github.com/beagleboard/pocketbeagle/wiki/System-Reference-Manual#72-mikrobus-socket-connections)[System Reference Manual - mikroBus socket] section on where to physically connect the Click boards.
 
-Check the [http://bbb.io/+6de395](Device Tree Support for Click Boards project entry) for information on how the overlays below are generated and how this wiki page is maintained.
+Check the (http://bbb.io/+6de395)[Device Tree Support for Click Boards project entry] for information on how the overlays below are generated and how this wiki page is maintained.
 
 Some of these Click boards require the latest version of bb-cape-overlays, so make sure to double check your installed version:
 ```
