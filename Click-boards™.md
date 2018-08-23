@@ -1,12 +1,12 @@
-Click boards™ are a flagship hardware product line of MikroElektronika - over 400 add-on boards for interfacing microcontrollers with peripheral sensors or transceivers. These boards conform to mikroBUS™ – a standard conceived by MikroElektronika. https://www.mikroe.com/
+Click boards™ are a flagship hardware product line of MikroElektronika - over 400 add-on boards for interfacing microcontrollers with peripheral sensors or transceivers. These boards conform to mikroBUS™ – a standard conceived by MikroElektronika. https://www.mikroe.com/click
 
-We do not make any claims of compatibility nor adherence to their specification. We've just seen that many of the Click boards "just work".
+We do not make any claims of compatibility nor adherence to their specification. We've just seen that many of the Click Boards "just work". This page is meant to document the ones someone has tested.
 
 Check the [System Reference Manual - mikroBus socket](https://github.com/beagleboard/pocketbeagle/wiki/System-Reference-Manual#72-mikrobus-socket-connections) section on where to physically connect the Click boards.
 
 Check the [Device Tree Support for Click Boards project entry](http://bbb.io/+6de395) for information on how the overlays below are generated and how this wiki page is maintained.
 
-Some of these Click boards require the latest version of bb-cape-overlays, so make sure to double check your installed version:
+Some of these Click Boards require the latest version of bb-cape-overlays, so make sure to double check your installed version:
 ```
 debian@beaglebone:~$ dpkg -s bb-cape-overlays | grep '^Version:'
 Version: 4.4.20170927.0-0rcnee1~stretch+20170927
