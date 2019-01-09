@@ -34,8 +34,6 @@ The production design was done in [https://github.com/beagleboard/pocketbeagle/t
 
 We also validated an implementation in [https://github.com/beagleboard/pocketbeagle/tree/master/KiCAD KiCAD].
 
-We are in the process of completing the conversion to [https://upverter.com/Beagle/4178234c2cd6fe88/Pocket-Beagle---NEW/ Upverter], but have a couple of issues to clean up.
-
 ===What is the status of the software?===
 It is possible to modify the bootloader, device tree and boot scripts on existing BeagleBone images and we are in the process of releasing an updated image ready to boot. However, we have big plans. This hardware release is just the start and expect the software experience to improve radically over the next few months. We'll be sharing development plans on https://beagleboard.org/discuss.
 
