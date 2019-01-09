@@ -81,3 +81,9 @@ The standard [http://beagleboard.org/getting-started getting started] instructio
 # Power up via USB
 # Wait for network adapter to appear and DHCP address assigned
 # ssh or browse to 192.168.7.2
+
+==Typical Gotchas==
+===Why isn't SPI1 working for me?===
+The spidev to use is /dev/spidev2.1. The Linux kernel on our default images start indexing SPI controllers at an index of 1, so SPI0 is /dev/spidev1.0 and SPI1 is /dev/spidev2.1.
+
+Oh, and did you notice the .1? On the PocketBeagle headers we brought out CS1, not CS0, on the SPI1 controller, so make sure to choose the correct chip select (CS) as well.
