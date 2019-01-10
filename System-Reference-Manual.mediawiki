@@ -482,6 +482,8 @@ The board can be powered from three different sources:
 * A power supply with a USB connector.
 * Expansion Header pins.
 
+'''Note:''' VIN-USB is directly shorted between the USB connector on PocketBeagle and USB1_VI on the expansion headers. You should only source power to the board over one of these and may optionally use the other as a power sink.
+
 The tables below show the power related pins available on PocketBeagle's Expansion Headers.
 
 ====== Table 5. Power Inputs Available on Expansion Headers  ======
