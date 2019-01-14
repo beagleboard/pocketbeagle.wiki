@@ -33,6 +33,12 @@ watch -n0 cat /sys/class/gpio/gpio117/value
 watch -n0 cat /sys/bus/iio/devices/iio\:device0/in_voltage0_raw
 ```
 
+## I2C Accelerometer
+
+```
+watch -n0 "cat /sys/bus/iio/devices/iio\:device1/in_accel_x_raw;cat /sys/bus/iio/devices/iio\:device1/in_accel_y_raw;cat /sys/bus/iio/devices/iio\:device1/in_accel_z_raw"                                                                                                  
+```
+
 ## SPI 7-segment LEDs
 
 ```
@@ -50,12 +56,6 @@ echo 1 > /sys/class/leds/techlab\:\:seg11/brightness
 echo 1 > /sys/class/leds/techlab\:\:seg12/brightness
 echo 1 > /sys/class/leds/techlab\:\:seg13/brightness
 echo 1 > /sys/class/leds/techlab\:\:seg14/brightness
-```
-
-## I2C Accelerometer
-
-```
-watch -n0 "cat /sys/bus/iio/devices/iio\:device1/in_accel_x_raw;cat /sys/bus/iio/devices/iio\:device1/in_accel_y_raw;cat /sys/bus/iio/devices/iio\:device1/in_accel_z_raw"                                                                                                  
 ```
 
 ## PWM RGB LED
