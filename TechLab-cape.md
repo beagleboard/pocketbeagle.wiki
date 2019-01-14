@@ -19,6 +19,25 @@ watch -n0 cat /sys/class/gpio/gpio117/value
 watch -n0 cat /sys/bus/iio/devices/iio\:device0/in_voltage0_raw
 ```
 
+## SPI 7-segment LEDs
+
+```
+echo 1 > /sys/class/leds/techlab\:\:seg0/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg1/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg2/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg3/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg4/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg5/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg6/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg8/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg9/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg10/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg11/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg12/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg13/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg14/brightness
+```
+
 ## Version info for examples
 ```
 debian@beaglebone:/var/lib/cloud9$ sudo /opt/scripts/tools/version.sh
