@@ -1,4 +1,17 @@
+## Buttons
 
+### **L**
+
+```
+watch -n0 cat /sys/class/gpio/gpio45/value
+```
+
+### **R**
+
+```
+config-pin p1.29 gpio
+watch -n0 cat /sys/class/gpio/gpio117/value
+```
 
 ## Version info for examples
 ```
