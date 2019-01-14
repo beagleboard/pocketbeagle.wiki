@@ -1,6 +1,6 @@
 
 
-== Version info for examples
+## Version info for examples
 ```
 debian@beaglebone:/var/lib/cloud9$ sudo /opt/scripts/tools/version.sh
 [sudo] password for debian:
