@@ -117,7 +117,7 @@ echo start | sudo tee /sys/class/remoteproc/remoteproc1/state
 ## mikroBUS
 | Left               | Right             |
 |--------------------|-------------------|
-| AIN6/GPIO87 (P1_2) | PWM1A (P2_1)      |
+| AIN6/GPIO87 (P1_2) | PWM1A (P2_1) **   |
 | INT/GPIO89 (P1_4)  | RST/GPIO23 (P2_3) |
 | SPI0 CS (P1_6)     | UART4 RX (P2_5)   |
 | SPI0 CLK (P1_8)    | UART4 TX (P2_7)   |
@@ -126,6 +126,7 @@ echo start | sudo tee /sys/class/remoteproc/remoteproc1/state
 | +5V/VOUT           | +3.3V             |
 | GND                | GND               |
 
+* ** PWM1A (P2_1) is shared with the green of the RGB LED.
 
 ## To do
 
