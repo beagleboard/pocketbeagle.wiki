@@ -1,4 +1,4 @@
-Click boards™ are a flagship hardware product line of MikroElektronika - over 400 add-on boards for interfacing microcontrollers with peripheral sensors or transceivers. These boards conform to mikroBUS™ – a standard conceived by MikroElektronika. https://www.mikroe.com/click
+Click boards™ are a flagship hardware product line of MikroElektronika - over 500 add-on boards for interfacing microcontrollers with peripheral sensors or transceivers. These boards conform to mikroBUS™ – a standard conceived by MikroElektronika. https://www.mikroe.com/click
 
 We do not make any claims of compatibility nor adherence to their specification. We've just seen that many of the Click Boards "just work". This page is meant to document the ones someone has tested.
 
@@ -70,10 +70,8 @@ To load an overlay, remove the # and replace the \<fileX\> with the matching nam
 
 * bb-cape-overlays: (minimum version: 4.4.20180126.0-0rcnee0)
 * Kernel: (minimum version: 4.9.80-ti-r98/4.14)
-```
-PB-SPI0-MICROSD-CLICK.dtbo
-PB-SPI1-MICROSD-CLICK.dtbo
-```
+* [PB-SPI0-MICROSD-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI0-MICROSD-CLICK.dts)
+* [PB-SPI1-MICROSD-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI1-MICROSD-CLICK.dts)
 
 # RTC:
 
@@ -81,28 +79,22 @@ PB-SPI1-MICROSD-CLICK.dtbo
 
 * bb-cape-overlays: (minimum version: 4.4.20170928.1-0rcnee1)
 * Kernel: (minimum version: 4.4/4.9/4.14)
-```
-PB-I2C1-RTC-CLICK.dtbo
-PB-I2C2-RTC-CLICK.dtbo
-```
+* [PB-I2C1-RTC-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-I2C1-RTC-CLICK.dts)
+* [PB-I2C2-RTC-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-I2C2-RTC-CLICK.dts)
 
 ## [RTC5 click](https://shop.mikroe.com/rtc-5-click)
 
 * bb-cape-overlays: (minimum version: 4.4.20171002.0-0rcnee1)
 * Kernel: (minimum version: 4.4/4.9/4.14)
-```
-PB-SPI0-RTC-5-CLICK.dtbo
-PB-SPI1-RTC-5-CLICK.dtbo
-```
+* [PB-SPI0-RTC-5-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI0-RTC-5-CLICK.dts)
+* [PB-SPI1-RTC-5-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-SPI1-RTC-5-CLICK.dts)
 
 ## [RTC 6 click](https://shop.mikroe.com/rtc6-click)
 
 * bb-cape-overlays: (minimum version: 4.4.20170927.0-0rcnee1)
 * Kernel: (minimum version: 4.4/4.9/4.14)
-```
-PB-I2C1-RTC-6-CLICK.dtbo
-PB-I2C2-RTC-6-CLICK.dtbo
-```
+* [PB-I2C1-RTC-6-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-I2C1-RTC-6-CLICK.dts)
+* [PB-I2C2-RTC-6-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-I2C2-RTC-6-CLICK.dts)
 
 # Sensors:
 
@@ -110,28 +102,22 @@ PB-I2C2-RTC-6-CLICK.dtbo
 
 * bb-cape-overlays: (minimum version: 4.4.20171004.0-0rcnee1)
 * Kernel: (minimum version: 4.14)
-```
-PB-I2C1-MPU-9DOF-CLICK.dtbo
-PB-I2C2-MPU-9DOF-CLICK.dtbo
-```
+* [PB-I2C1-MPU-9DOF-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-I2C1-MPU-9DOF-CLICK.dts)
+* [PB-I2C2-MPU-9DOF-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-I2C2-MPU-9DOF-CLICK.dts)
 
 ## [Weather click](https://shop.mikroe.com/weather-click)
 
 * bb-cape-overlays: (minimum version: 4.4.20171004.1-0rcnee1)
 * Kernel: (minimum version: 4.4/4.9/4.14)
-```
-PB-I2C1-WEATHER-CLICK.dtbo
-PB-I2C2-WEATHER-CLICK.dtbo
-```
+* [PB-I2C1-WEATHER-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-I2C1-WEATHER-CLICK.dts)
+* [PB-I2C2-WEATHER-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-I2C2-WEATHER-CLICK.dts)
 
 ## [Thunder click](https://shop.mikroe.com/thunder-click)
 
 * bb-cape-overlays: (minimum version: 4.4.20171004.2-0rcnee1)
 * Kernel: (minimum version: 4.4/4.9/4.14)
-```
-PB-I2C0-THUNDER-CLICK.dtbo
-PB-I2C1-THUNDER-CLICK.dtbo
-```
+* [PB-I2C0-THUNDER-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-I2C0-THUNDER-CLICK.dts)
+* [PB-I2C1-THUNDER-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-I2C1-THUNDER-CLICK.dts)
 
 # GPS:
 
@@ -139,15 +125,11 @@ PB-I2C1-THUNDER-CLICK.dtbo
 
 * bb-cape-overlays: (minimum version: 4.4.20180412.0-0rcnee1)
 * Kernel: (minimum version: 4.4/4.9/4.14)
-```
-PB-UART4-GNSS-4-CLICK.dtbo
-```
+* [PB-UART4-GNSS-4-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-UART4-GNSS-4-CLICK.dts)
 
 ## [GNSS 5 click (with pps)](https://www.mikroe.com/gnss-5-click)
 
 * [External Antenna](https://www.digikey.com/products/en?lang=en&KeyWords=535-12915-ND)
 * bb-cape-overlays: (minimum version: 4.4.20180412.0-0rcnee1)
 * Kernel: (minimum version: 4.9.88-ti-r110/4.14)
-```
-PB-UART4-GNSS-5-CLICK.dtbo
-```
+* [PB-UART4-GNSS-5-CLICK.dtbo](https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/PB-UART4-GNSS-5-CLICK.dts)
