@@ -92,13 +92,21 @@ echo 1 > /sys/class/leds/techlab\:\:seg14/brightness
 ```
 
 ## PWM RGB LED
+* Red
+  * Pin: P1_33
+  * PWM: EHRPWM0B
+* Green
+  * Pin: P2_1
+  * PWM: EHRPWM1A
+* Blue
+  * Pin: P1_36
+  * PWM: EHRPWM0A
 
 ```
-echo 10 | sudo tee /sys/class/leds/techlab\:\:green/brightness
-echo 10 | sudo tee /sys/class/leds/techlab\:\:blue/brightness
-#echo pwm > /sys/devices/platform/ocp/ocp\:P1_33_pinmux/state
 config-pin p1.33 pwm
 echo 10 | sudo tee /sys/class/leds/techlab\:\:red/brightness
+echo 10 | sudo tee /sys/class/leds/techlab\:\:green/brightness
+echo 10 | sudo tee /sys/class/leds/techlab\:\:blue/brightness
 ```
 
 ## PRU Buzzer
