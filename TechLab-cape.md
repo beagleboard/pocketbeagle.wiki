@@ -37,6 +37,17 @@ echo 1 > /sys/class/leds/techlab\:\:seg12/brightness
 echo 1 > /sys/class/leds/techlab\:\:seg13/brightness
 echo 1 > /sys/class/leds/techlab\:\:seg14/brightness
 ```
+
+## PWM RGB LED
+
+```
+echo 10 > /sys/class/leds/techlab\:\:green/brightness
+echo 10 > /sys/class/leds/techlab\:\:blue/brightness
+#echo pwm > /sys/devices/platform/ocp/ocp\:P1_33_pinmux/state
+config-pin p1.33 pwm
+echo 10 > /sys/class/leds/techlab\:\:red/brightness
+```
+
 ## To do
 
 ### Install overlays
