@@ -89,6 +89,7 @@ echo 1 > /sys/class/leds/techlab\:\:seg14/brightness
 * Red
   * Pin: P1_33
   * PWM: EHRPWM0B
+  * PRU: PRU0_1
 * Green
   * Pin: P2_1
   * PWM: EHRPWM1A
