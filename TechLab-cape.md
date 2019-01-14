@@ -1,12 +1,12 @@
 ## Buttons
 
-### **L**
+**L**
 
 ```
 watch -n0 cat /sys/class/gpio/gpio45/value
 ```
 
-### **R**
+**R**
 
 ```
 config-pin p1.29 gpio
