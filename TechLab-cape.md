@@ -1,5 +1,7 @@
 # Getting Started
 
+## Use image XYZ or newer
+
 ## Install overlays
 
 ```
