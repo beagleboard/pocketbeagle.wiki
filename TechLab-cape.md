@@ -37,6 +37,48 @@ echo 1 > /sys/class/leds/techlab\:\:seg12/brightness
 echo 1 > /sys/class/leds/techlab\:\:seg13/brightness
 echo 1 > /sys/class/leds/techlab\:\:seg14/brightness
 ```
+## To do
+
+```
+echo 10 > /sys/class/leds/techlab\:\:green/brightness
+echo 100 > /sys/class/leds/techlab\:\:blue/brightness
+echo pwm > /sys/devices/platform/ocp/ocp\:P1_33_pinmux/state
+echo 200 > /sys/class/leds/techlab\:\:red/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg0/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg1/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg2/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg3/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg4/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg5/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg6/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg8/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg9/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg10/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg11/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg12/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg13/brightness
+echo 1 > /sys/class/leds/techlab\:\:seg14/brightness
+echo pruout > /sys/devices/platform/ocp/ocp\:P2_30_pinmux/state
+echo start > /sys/class/remoteproc/remoteproc1/state
+echo stop > /sys/class/remoteproc/remoteproc1/state
+echo start > /sys/class/remoteproc/remoteproc1/state
+cat /sys/bus/iio/devices/iio\:device0/in_voltage0_raw
+cat /sys/bus/iio/devices/iio\:device0/in_voltage0_raw
+cat /sys/bus/iio/devices/iio\:device1/in_accel_x_raw
+cat /sys/bus/iio/devices/iio\:device1/in_accel_x_raw
+cat /sys/bus/iio/devices/iio\:device1/in_accel_x_raw
+echo gpio > /sys/class/leds/techlab\:\:seg0/trigger
+echo 45 > /sys/class/leds/techlab\:\:seg0/gpio
+echo 1 > /sys/class/leds/techlab\:\:seg0/inverted
+cat /sys/class/leds/techlab\:\:seg0/brightness
+cat /sys/class/leds/techlab\:\:seg0/brightness
+echo gpio > /sys/devices/platform/ocp/ocp\:P1_29_pinmux/state
+echo gpio > /sys/class/leds/techlab\:\:seg1/trigger
+echo 117 > /sys/class/leds/techlab\:\:seg1/gpio
+echo 1 > /sys/class/leds/techlab\:\:seg1/inverted
+cat /sys/class/leds/techlab\:\:seg1/brightness
+cat /sys/class/leds/techlab\:\:seg1/brightness
+```
 
 ## Version info for examples
 ```
