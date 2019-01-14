@@ -114,8 +114,20 @@ echo stop | sudo tee /sys/class/remoteproc/remoteproc1/state
 echo start | sudo tee /sys/class/remoteproc/remoteproc1/state
 ```
 
-## To do
+## mikroBUS
+| Left               | Right             |
+|--------------------|-------------------|
+| AIN6/GPIO87 (P1_2) | PWM1A (P2_1)      |
+| INT/GPIO89 (P1_4)  | RST/GPIO23 (P2_3) |
+| SPI0 CS (P1_6)     | UART4 RX (P2_5)   |
+| SPI0 CLK (P1_8)    | UART4 TX (P2_7)   |
+| SPI0 MISO (P1_10)  | I2C1 SCL (P2_9)   |
+| SPI0 MOSI (P1_12)  | I2C1 SDA (P2_11)  |
+| +5V/VOUT           | +3.3V             |
+| GND                | GND               |
 
+
+## To do
 
 ```
 echo 10 > /sys/class/leds/techlab\:\:green/brightness
