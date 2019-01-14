@@ -24,25 +24,19 @@ sudo shutdown -r now
 # Testing interfaces
 
 ## Buttons
-
-**L**
-* Pin: P2_33
-* Ball: R12
-* GPIO: 45
-
-```
-watch -n0 cat /sys/class/gpio/gpio45/value
-```
-
-**R**
-* Pin: P1_29
-* Ball: A14
-* GPIO: 117
-* PRU: PRU0_7
+* L
+  * Pin: P2_33
+  * Ball: R12
+  * GPIO: 45
+* R
+  * Pin: P1_29
+  * Ball: A14
+  * GPIO: 117
+  * PRU: PRU0_7
 
 ```
 config-pin p1.29 gpio
-watch -n0 cat /sys/class/gpio/gpio117/value
+cd /sys/class/gpio;watch -n0 cat gpio45/value gpio117/value
 ```
 
 ## Light sensor
