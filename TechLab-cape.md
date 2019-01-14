@@ -13,6 +13,12 @@ config-pin p1.29 gpio
 watch -n0 cat /sys/class/gpio/gpio117/value
 ```
 
+## Light sensor
+
+```
+watch -n0 cat /sys/bus/iio/devices/iio\:device0/in_voltage0_raw
+```
+
 ## Version info for examples
 ```
 debian@beaglebone:/var/lib/cloud9$ sudo /opt/scripts/tools/version.sh
