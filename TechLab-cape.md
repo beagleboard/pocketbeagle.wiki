@@ -26,12 +26,19 @@ sudo shutdown -r now
 ## Buttons
 
 **L**
+* Pin: P2_33
+* Ball: R12
+* GPIO: 45
 
 ```
 watch -n0 cat /sys/class/gpio/gpio45/value
 ```
 
 **R**
+* Pin: P1_29
+* Ball: A14
+* GPIO: 117
+* PRU: PRU0_7
 
 ```
 config-pin p1.29 gpio
@@ -39,18 +46,33 @@ watch -n0 cat /sys/class/gpio/gpio117/value
 ```
 
 ## Light sensor
+* Pin: P1_19
+* Ball: B6
+* AIN: 0
 
 ```
 watch -n0 cat /sys/bus/iio/devices/iio\:device0/in_voltage0_raw
 ```
 
 ## I2C Accelerometer
+* Bus: I2C2
+* Pins:
+  * SDA: P1_26
+  * SCL: P1_28
+  * INT1: P1_34
+  * INT2: P1_33
 
 ```
-watch -n0 "cat /sys/bus/iio/devices/iio\:device1/in_accel_x_raw;cat /sys/bus/iio/devices/iio\:device1/in_accel_y_raw;cat /sys/bus/iio/devices/iio\:device1/in_accel_z_raw"                                                                                                  
+cd /sys/bus/iio/devices/iio\:device1;watch -n0 cat in_accel_x_raw in_accel_y_raw in_accel_z_raw                                                                                                
 ```
 
 ## SPI 7-segment LEDs
+* Bus: SPI1
+* Pins:
+  * SCLK: P2_29
+  * CS1: P2_31
+  * MOSI: P2_25
+  * MISO: P2_27
 
 ```
 echo 1 > /sys/class/leds/techlab\:\:seg0/brightness
@@ -77,6 +99,16 @@ echo 10 | sudo tee /sys/class/leds/techlab\:\:blue/brightness
 #echo pwm > /sys/devices/platform/ocp/ocp\:P1_33_pinmux/state
 config-pin p1.33 pwm
 echo 10 | sudo tee /sys/class/leds/techlab\:\:red/brightness
+```
+
+## PRU Buzzer
+Requires PRU0 firmware image from beagle-tester. Needs to be put into the bone101 demos.
+
+```
+#echo pruout > /sys/devices/platform/ocp/ocp\:P2_30_pinmux/state
+config-pin p2.30 pruout
+echo stop | sudo tee /sys/class/remoteproc/remoteproc1/state
+echo start | sudo tee /sys/class/remoteproc/remoteproc1/state
 ```
 
 ## To do
