@@ -1,6 +1,15 @@
 # Getting Started
 
-## Use image XYZ or newer
+## Setup microSD card
+
+Use image XYZ or newer
+
+## Login
+
+Use Cloud9 IDE or serial terminal
+
+user: debian
+password: temppwd
 
 ## Install overlays
 
