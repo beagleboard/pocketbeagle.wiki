@@ -8,7 +8,7 @@ Use image XYZ or newer
 
 Use Cloud9 IDE or serial terminal
 
-user: debian
+user: debian<br>
 password: temppwd
 
 ## Install overlays
