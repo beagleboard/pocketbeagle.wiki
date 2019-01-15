@@ -2096,7 +2096,7 @@ When printing this document you will need to print this chart separately.
 |-
 | P2.31
 | SPI1_CS
-| P2.31 (SPI1-CS)
+| P2.31 (SPI1-CS1)
 | A15
 | A4
 | xdma_event_intr0
