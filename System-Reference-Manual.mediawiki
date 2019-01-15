@@ -380,7 +380,7 @@ Figure 21 below shows the locations of the devices, connectors, LEDs, and switch
 * '''The Octavo Systems OSD3358-512M-BSM System-In-Package''' is the processor system for the board
 * '''P1 and P2 Headers''' come unpopulated so a user may choose their orientation
 * '''User LEDs''' provides 4 programmable blue LEDs
-* '''Power BUTTON''' can we used to power up or power down the board (see section 3.3.3 for details)
+* '''Power BUTTON''' can be used to power up or power down the board (see section 3.3.3 for details)
 * '''USB 2.0 OTG''' is a microUSB connection to a PC that can also power the board
 * '''Power LED''' provides communication regarding the power to the board
 * '''microSD''' slot is where a microSD card can be installed.
@@ -481,6 +481,8 @@ The board can be powered from three different sources:
 * A USB port on a PC.
 * A power supply with a USB connector.
 * Expansion Header pins.
+
+'''Note:''' VIN-USB is directly shorted between the USB connector on PocketBeagle and USB1_VI on the expansion headers. You should only source power to the board over one of these and may optionally use the other as a power sink.
 
 The tables below show the power related pins available on PocketBeagle's Expansion Headers.
 
@@ -601,7 +603,7 @@ Serial debug is provided via UART0 on the processor.  See Section 5.3.4 for the 
 ====== Figure 28. Serial Debug Connections  ======
 [[images/28fig-PB-serialdebug.png]]
 
-If serial boot is not used, the UART0 can be used to view boot messages during startup and can provide access to a console using a terminal access program like [http://www.putty.org/ ''Putty''].  To view the boot messages or use the console the UART should be set to a baud rate of 115200 and use 8 bits for data, no stop bit and 1 parity bit (8N1).
+If serial boot is not used, the UART0 can be used to view boot messages during startup and can provide access to a console using a terminal access program like [http://www.putty.org/ ''Putty''].  To view the boot messages or use the console the UART should be set to a baud rate of 115200 and use 8 bits for data, no parity bit and 1 stop bit (8N1).
 
 = '''6.0 Detailed Hardware Design ''' =
 
@@ -2094,7 +2096,7 @@ When printing this document you will need to print this chart separately.
 |-
 | P2.31
 | SPI1_CS
-| P2.31 (SPI1-CS)
+| P2.31 (SPI1-CS1)
 | A15
 | A4
 | xdma_event_intr0
