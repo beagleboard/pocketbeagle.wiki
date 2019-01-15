@@ -1,3 +1,4 @@
+# Introduction
 Click boards™ are a flagship hardware product line of MikroElektronika - over 500 add-on boards for interfacing microcontrollers with peripheral sensors or transceivers. These boards conform to mikroBUS™ – a standard conceived by MikroElektronika. https://www.mikroe.com/click
 
 We do not make any claims of compatibility nor adherence to their specification. We've just seen that many of the Click Boards "just work". This page is meant to document the ones someone has tested.
@@ -25,6 +26,18 @@ U-Boot can currently load up to 4 overlays thru /boot/uEnv.txt
 
 To load an overlay, remove the # and replace the \<fileX\> with the matching name.
 
+Table of contents
+=================
+* [Introduction](#introduction)
+* [Table of contents](#table-of-contents)
+* [UART](#uart)
+* [Networking](#networking)
+* [Display](#display)
+* [Storage](#storage)
+* [RTC](#rtc)
+* [Sensors](#sensors)
+* [GPS](#gps)
+
 # UART:
 
 ## [USB UART click](https://shop.mikroe.com/usb-uart-click)
@@ -32,7 +45,7 @@ To load an overlay, remove the # and replace the \<fileX\> with the matching nam
 * bb-cape-overlays: (none required)
 * Kernel: (minimum version: 4.4/4.9/4.14)
 
-# Ethernet:
+# Networking:
 
 ## [ETH click](https://shop.mikroe.com/eth-click)
 
