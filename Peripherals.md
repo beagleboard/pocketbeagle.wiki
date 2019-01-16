@@ -1,3 +1,14 @@
+# Introduction
+
+This page covers some aspects of setting up some peripherals for use on the default Debian images.
+
+_TO-DO_: Add some of the more standard stuff here for completeness. All GPIO would be too much, but maybe we could put a big table at the end.
+
+# Table of Contents
+* [UART](#uart)
+* [PWM](#pwm)
+* [CAN](#can)
+
 # UART
 * ttyS0 (getty console by default)
 
