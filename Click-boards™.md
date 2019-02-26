@@ -1,5 +1,5 @@
 # Introduction
-Click boards™ are a flagship hardware product line of MikroElektronika - over 500 add-on boards for interfacing microcontrollers with peripheral sensors or transceivers. These boards conform to mikroBUS™ – a standard conceived by MikroElektronika. https://www.mikroe.com/click
+Click boards™ are a flagship hardware product line of MikroElektronika - over 600 add-on boards for interfacing microcontrollers with peripheral sensors or transceivers. These boards conform to mikroBUS™ – a standard conceived by MikroElektronika. https://www.mikroe.com/click
 
 We do not make any claims of compatibility nor adherence to their specification. We've just seen that many of the Click Boards "just work". This page is meant to document the ones someone has tested.
 
