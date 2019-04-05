@@ -1,3 +1,5 @@
+Go see https://beagleboard.org/techlab
+
 # Getting Started
 
 ## Setup microSD card
