@@ -1,6 +1,12 @@
 # Get an image
 
-Make sure your image is newer than Sept 14, 2018 as that is when the overlay was added: https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/BBORG_GAMEPUP-00A2.dts
+Make sure your image is newer than Sept 14, 2018 as that is when the overlay was added: 
+https://github.com/beagleboard/bb.org-overlays/blob/master/src/arm/BBORG_GAMEPUP-00A2.dts
+
+The image up on https://beagleboard.org/latest-images is currently:
+https://debian.beagleboard.org/images/bone-debian-9.5-iot-armhf-2018-10-07-4gb.img.xz
+
+That should be new enough.
 
 # Install overlay
 
