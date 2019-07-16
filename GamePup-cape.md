@@ -11,6 +11,6 @@ That should be new enough.
 # Install overlay
 
 ```
-sudo sed -i -e "s/#?uboot_overlay_addr0=.*$/uboot_overlay_addr0=\/lib\/firmware\/BBORG_GAMEPUP-00A2.dtbo/;" /boot/uEnv.txt
+echo uboot_overlay_addr0=/lib/firmware/BBORG_GAMEPUP-00A2.dtbo | sudo tee -a /boot/uEnv.txt
 sudo shutdown -r now
 ```
