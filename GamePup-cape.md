@@ -14,3 +14,9 @@ That should be new enough.
 echo uboot_overlay_addr0=/lib/firmware/BBORG_GAMEPUP-00A2.dtbo | sudo tee -a /boot/uEnv.txt
 sudo shutdown -r now
 ```
+
+# Sound
+
+For now, a bit of a hack must be applied to get the sound to work:
+
+https://github.com/jadonk/bb.org-overlays/commit/b6aecdd60acc25115531599223222f99d000b1b6
