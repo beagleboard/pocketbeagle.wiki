@@ -1,5 +1,7 @@
 Go see https://beagleboard.org/techlab
 
+Purchase a full selection of parts via https://www.digikey.com/short/p01cj1
+
 # Getting Started
 
 ## Setup microSD card
