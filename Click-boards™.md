@@ -1,6 +1,8 @@
 # Introduction
 Click boards™ are a flagship hardware product line of MikroElektronika - over 600 add-on boards for interfacing microcontrollers with peripheral sensors or transceivers. These boards conform to mikroBUS™ – a standard conceived by MikroElektronika. https://www.mikroe.com/click
 
+See https://elinux.org/Mikrobus for information on how the support is looking to evolve.
+
 We do not make any claims of compatibility nor adherence to their specification. We've just seen that many of the Click Boards "just work". This page is meant to document the ones someone has tested.
 
 Check the [System Reference Manual - mikroBus socket](https://github.com/beagleboard/pocketbeagle/wiki/System-Reference-Manual#72-mikrobus-socket-connections) section on where to physically connect the Click boards.
