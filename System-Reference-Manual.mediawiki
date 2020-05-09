@@ -1926,7 +1926,7 @@ When printing this document you will need to print this chart separately.
 | pr1_pru0_pru_r31_15
 | gpio1_15P
 |-
-| 2.19
+| P2.19
 | 27
 | P2.19 (GPIO0.27)
 | U12
