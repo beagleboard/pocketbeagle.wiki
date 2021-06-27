@@ -2177,6 +2177,20 @@ When printing this document you will need to print this chart separately.
 | pr1_pru1_pru_r30_8
 | pr1_pru1_pru_r31_8
 | gpio2_22
+|-
+| P2.36
+| A7(1.8)
+| P2.36 (AIN7)
+|
+| N13
+| ain7
+|
+|
+|
+|
+|
+|
+|
 |}
 
 
