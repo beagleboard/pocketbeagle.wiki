@@ -1097,7 +1097,7 @@ All signals on the expansion headers are '''''3.3V''''' unless otherwise indicat
 
 '''NOTE: DO NOT APPLY VOLTAGE TO ANY I/O PIN WHEN POWER IS NOT SUPPLIED TO THE BOARD. IT WILL DAMAGE THE PROCESSOR AND VOID THE WARRANTY. '''
 
-'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE SYS_RESET LINE GOES HIGH. '''
+'''NO PINS ARE TO BE DRIVEN UNTIL AFTER THE NRESET LINE GOES HIGH. '''
 
 Figure 42 shows a color coded chart with an overview of the most popular functions of PocketBeagle's Expansion Header pins.
 The Header Pin tables in Sections 7.1.1 and 7.1.2 show the full pin assignments for each header.
