@@ -1,4 +1,4 @@
-[[images/PocketBeagle-size-compare-small.jpg|598x400px]]
+v[[images/PocketBeagle-size-compare-small.jpg|598x400px]]
 
 '''PocketBeagle'''
 
@@ -323,7 +323,7 @@ This section covers the specifications and features of the board in a chart and 
 |-
 | Non-Volatile Memory||4KB I2C EEPROM for board configuration information
 |-
-| Power Management||TPS65217C PMIC along with TL5209 LDO to provide power to the system with integrated 1-cell LiPo battery support
+| Power Management||TPS65217C PMIC along with TL5209 LDO to provide power to the system with integrated 1-cell LiPo battery support (for more info about battery usage see [[OCTAVO APP NOTE|https://octavosystems.com/app_notes/am335x-battery-applications-with-osd335x-sip/]])
 |-
 | colspan="2" | Connectivity : |
 |-
